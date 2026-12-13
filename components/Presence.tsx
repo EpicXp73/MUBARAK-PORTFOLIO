@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import Reveal from "./Reveal";
-import { DISCORD_ID, activityImage, avatarUrl, msToClock, statusMeta, type LanyardData, type LanyardActivity } from "@/lib/lanyard";
+import { DISCORD_ID, activityImage, avatarUrl, msToClock, statusMeta, type LanyardData } from "@/lib/lanyard";
 type SocketPayload={op:number;t?:"INIT_STATE"|"PRESENCE_UPDATE";d:unknown};
 export default function Presence(){
   const [data,setData]=useState<LanyardData|null>(null);
