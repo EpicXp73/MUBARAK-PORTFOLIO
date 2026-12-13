@@ -1,12 +1,18 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-:root{color-scheme:dark;--grid:rgba(148,163,184,.055);--bg:#080b12;--panel:#101827;--line:rgba(148,163,184,.16);--muted:#94a3b8;--text:#edf2fb;--blue:#8ca8ff;--mint:#65e6c2}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg)!important;color:var(--text)!important;overflow-x:hidden;font-family:Arial,Helvetica,sans-serif!important}body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 12% 0%,rgba(79,108,196,.18),transparent 38%),radial-gradient(ellipse at 90% 28%,rgba(43,178,151,.09),transparent 32%),linear-gradient(rgba(148,163,184,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.035) 1px,transparent 1px);background-size:auto,auto,44px 44px,44px 44px}
-a{color:inherit;text-decoration:none}::selection{background:#8ca8ff;color:#080b12}:focus-visible{outline:2px solid var(--mint);outline-offset:4px}
-/* Premium dark visual system */
-.bg-paper,.bg-paper2{background:#080b12!important}.text-ink{color:#edf2fb!important}.text-muted{color:#94a3b8!important}.bg-white{background:linear-gradient(145deg,rgba(19,27,42,.97),rgba(11,16,27,.97))!important}.bg-lime{background:#8ca8ff!important}.text-paper{color:#080b12!important}.border-line{border-color:rgba(148,163,184,.16)!important}.grid-paper{background:none!important}.tape{display:none!important}.font-hand,.font-script,.font-garamond{font-family:Arial,Helvetica,sans-serif!important}.font-hand{font-weight:600!important;letter-spacing:-.035em}.font-script{font-weight:700!important;letter-spacing:-.04em}.font-garamond{font-weight:650!important;letter-spacing:-.055em}.shadow-polaroid{box-shadow:0 22px 70px rgba(0,0,0,.26)!important}.rotate-1,.-rotate-1,.rotate-2,.-rotate-2,.rotate-3,.-rotate-3{transform:none!important}.rounded{border-radius:1.25rem!important}.rule{height:1px!important;background:linear-gradient(90deg,rgba(124,156,255,.7),rgba(148,163,184,.08))!important}.section-title{font-family:Arial,Helvetica,sans-serif!important;font-size:clamp(1.8rem,4vw,2.5rem)!important;font-weight:700!important;letter-spacing:-.045em!important;color:#fff!important}.grid-paper{opacity:0!important}
-/* Consistent surfaces, links and interactions */
-header{background:rgba(8,11,18,.88)!important;border-color:rgba(148,163,184,.12)!important;backdrop-filter:blur(18px)}header a:hover{color:#fff}section{scroll-margin-top:6rem}.bg-white .text-ink{color:#edf2fb!important}.bg-white .text-muted{color:#94a3b8!important}button,a{transition-duration:220ms}a:hover{color:#c6d3ff}img{max-width:100%}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+:root{color-scheme:dark;--bg:#080b12;--surface:#0e1521;--text:#edf2fb;--muted:#94a3b8;--line:rgba(148,163,184,.14);--accent:#a9bbff;--mint:#65e6c2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:6rem;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;overflow-x:hidden;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 12% 0%,rgba(79,108,196,.14),transparent 38%),radial-gradient(ellipse at 92% 28%,rgba(43,178,151,.07),transparent 32%),linear-gradient(rgba(148,163,184,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.025) 1px,transparent 1px);background-size:auto,auto,48px 48px,48px 48px}
+a{color:inherit;text-decoration:none}
+::selection{background:#a9bbff;color:#080b12}
+:focus-visible{outline:2px solid var(--mint);outline-offset:4px}
+button,a{-webkit-tap-highlight-color:transparent}
+img,svg{display:block;max-width:100%}
+section{scroll-margin-top:6rem}
+.font-mono{font-family:var(--font-mono),ui-monospace,monospace}
 .no-bar::-webkit-scrollbar{display:none}.no-bar{-ms-overflow-style:none;scrollbar-width:none}
+@media(hover:hover){a,button{transition-duration:220ms}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
