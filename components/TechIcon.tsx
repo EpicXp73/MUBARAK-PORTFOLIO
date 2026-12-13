@@ -1,0 +1,1 @@
+export default function TechIcon({slug,className}:{slug:string;className?:string}){return <span className={`grid h-full w-full place-items-center font-mono text-[.65rem] font-bold ${className??""}`} aria-hidden>{slug==="TypeScript"?"TS":slug==="JavaScript"?"JS":slug==="Python"?"Py":"N"}</span>;}
