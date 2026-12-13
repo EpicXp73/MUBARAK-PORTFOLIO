@@ -7,5 +7,5 @@ const hand=Caveat({subsets:["latin"],weight:["400","600","700"],variable:"--font
 const script=Parisienne({subsets:["latin"],weight:"400",variable:"--font-script",display:"swap"});
 const garamond=EB_Garamond({subsets:["latin"],weight:["400","500","600"],style:["normal","italic"],variable:"--font-garamond",display:"swap"});
 export const metadata:Metadata={metadataBase:new URL(siteUrl),title:siteTitle,description:siteDescription,applicationName:siteTitle,authors:[{name:"Mubarak",url:"https://github.com/EpicXp73"}],creator:"Mubarak",alternates:{canonical:"/"},openGraph:{title:siteTitle,description:siteDescription,url:siteUrl,type:"website",images:[{url:"/icon.svg",width:64,height:64,alt:siteTitle}]},twitter:{card:"summary",title:siteTitle,description:siteDescription,images:["/icon.svg"]},robots:{index:true,follow:true}};
-export const viewport:Viewport={themeColor:"#FBF8EC",width:"device-width",initialScale:1};
+export const viewport:Viewport={themeColor:"#080b12",width:"device-width",initialScale:1};
 export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en" className={`${mono.variable} ${hand.variable} ${script.variable} ${garamond.variable}`}><body className="font-mono antialiased">{children}</body></html>;}
