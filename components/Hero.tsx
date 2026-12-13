@@ -1,6 +1,7 @@
 import { profile, software } from "@/lib/data";
 import Reveal from "./Reveal";
 import { ArrowIcon, GithubIcon } from "./Icons";
+import ProfileVisual from "./ProfileVisual";
 export default function Hero() {
   return <section id="about" className="relative scroll-mt-28 overflow-hidden pb-16 pt-16 sm:pb-24 sm:pt-24">
     <div aria-hidden className="pointer-events-none absolute -right-32 top-0 h-96 w-96 rounded-full bg-[#607fff]/10 blur-[110px]"/>
@@ -18,10 +19,8 @@ export default function Hero() {
         <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-[#8ca8ff]/20 via-transparent to-[#65e6c2]/10 blur-2xl"/>
         <div className="relative overflow-hidden rounded-[1.7rem] border border-white/10 bg-gradient-to-br from-[#18243a] to-[#0d1421] p-5 shadow-[0_30px_100px_rgba(0,0,0,.35)] sm:p-7">
           <div className="flex items-center justify-between"><span className="text-[10px] font-semibold uppercase tracking-[.2em] text-slate-400">A little about me</span><span className="font-mono text-[10px] text-[#65e6c2]">01 / PROFILE</span></div>
-          <div className="mt-8 grid aspect-[1.12/1] place-items-center overflow-hidden rounded-2xl border border-white/[.08] bg-[radial-gradient(circle_at_50%_35%,rgba(140,168,255,.22),transparent_55%),linear-gradient(145deg,#17243a,#0b111c)]">
-            <div className="relative grid h-40 w-40 place-items-center rounded-[2.5rem] border border-[#a9bbff]/30 bg-[#a9bbff]/[.08] shadow-[0_0_80px_rgba(140,168,255,.13)] sm:h-48 sm:w-48"><span className="text-8xl font-semibold tracking-[-.1em] text-[#c4d0ff] sm:text-9xl">M</span><span className="absolute -bottom-3 -right-3 rounded-full border border-[#65e6c2]/30 bg-[#0d1a1c] px-3 py-1.5 text-[9px] font-bold uppercase tracking-widest text-[#8af0d3]">Mubarak</span></div>
-          </div>
-          <div className="mt-6 flex items-end justify-between gap-4"><div><p className="text-lg font-semibold tracking-tight text-white">{profile.name}</p><p className="mt-1 text-xs text-slate-400">{profile.role}</p></div><span className="text-2xl text-[#8ca8ff]">✳</span></div>
+          <ProfileVisual/>
+                    <div className="mt-6 flex items-end justify-between gap-4"><div><p className="text-lg font-semibold tracking-tight text-white">{profile.name}</p><p className="mt-1 text-xs text-slate-400">{profile.role}</p></div><span className="text-2xl text-[#8ca8ff]">✳</span></div>
         </div>
       </div></Reveal>
     </div>
